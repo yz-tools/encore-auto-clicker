@@ -35,6 +35,7 @@ It works with your mouse and your keyboard, so that is a fair question.
 - It does not ask for administrator rights.
 - It takes the parts of Windows that it needs only from the Windows folder, not from files that lie next to it. This is new in version 1.2.1.
 - You can read all the code on this page, and make the app from it yourself, see [below](#for-programmers).
+- I publish this app in two places: on [GitHub](https://github.com/yz-tools/encore-auto-clicker) and on [itch.io](https://yz-tools.itch.io/encore-auto-clicker).
 
 Some antivirus programs warn about auto clickers in general. At VirusTotal, 67 of 69 virus scanners found nothing in version 1.2.1, among them Microsoft Defender (28 December 2026, [see the result](https://www.virustotal.com/gui/file/e705ca1ebbc671f1b80ed03a81b26514d201c5fac089ff3c8272d94965ad944c)). Two warn: SecureAge and Trapmine. They also warn about [Microsoft's old Minesweeper](https://www.virustotal.com/gui/file/bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41), so I think it is a false alarm.
 
